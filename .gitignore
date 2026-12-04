@@ -1,4 +1,7 @@
 # Byte-compiled / optimized / DLL files
+
+.gitignore
+.DS_Store
 __pycache__/
 *.py[codz]
 *$py.class
@@ -216,3 +219,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Reference implementation runtime outputs
+eval_output/
+analysis_output/
+.DS_Store
