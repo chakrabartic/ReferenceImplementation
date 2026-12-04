@@ -1,0 +1,5 @@
+# Gemini 4 Argon via the Interactions API (google-genai >= 3.5.0).
+google-genai>=3.5.0
+# Optional: Magika content-type detection (a built-in heuristic is used without it).
+magika>=0.5.1
+# System requirement: the git CLI (https://git-scm.com/downloads).

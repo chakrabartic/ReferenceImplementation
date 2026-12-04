@@ -1,0 +1,2 @@
+# Gemini 4 Argon via the Interactions API (google-genai >= 3.5.0).
+google-genai>=3.5.0
