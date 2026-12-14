@@ -1,0 +1,10 @@
+# Gemini 4 Argon via the Interactions API (google-genai >= 3.5.0).
+google-genai>=3.5.0
+# Cloud Storage: source objects, derived objects and the watcher state file.
+google-cloud-storage>=2.18.0
+# Gemini Enterprise (Discovery Engine) Data Store import and purge.
+google-cloud-discoveryengine>=0.13.0
+# Outlook .msg parsing (.eml uses the standard library).
+extract-msg>=0.48.0
+# System requirement: the ffmpeg CLI for video keyframes (https://ffmpeg.org/download.html),
+# unless you run with --frame-interval 0.
